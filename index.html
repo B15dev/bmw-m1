@@ -163,12 +163,12 @@ h1,h2,p,dl,dd,dt,figure{margin:0}
 .ch{
   min-height:100vh;
   min-height:100svh;
-  padding:78px var(--pad) 30px;
+  padding:78px var(--pad) 34px;
   display:flex;
   flex-direction:column;
-  justify-content:space-between;
-  gap:40px;
+  justify-content:flex-start;
 }
+.gap{height:clamp(170px,40vh,390px);flex:0 0 auto}
 .top-block,.bottom-block{max-width:620px}
 .bottom-block{margin-left:auto}
 @media (min-width:900px){
@@ -373,6 +373,7 @@ h2{
       <p class="eyebrow"><b>01</b><i></i>BMW Motorsport</p>
       <h1>The first<br>mid-engine<br>BMW<span class="dot">.</span></h1>
     </div>
+    <div class="gap" aria-hidden="true"></div>
     <div class="bottom-block">
       <p class="lede">Hand-built for racing, homologated for the road. Four hundred and fifty three cars between 1978 and 1981, and nothing quite like it since.</p>
       <dl class="quick">
@@ -390,6 +391,7 @@ h2{
       <p class="eyebrow"><b>02</b><i></i>The engine</p>
       <h2>One engine.<br>One purpose<span class="dot">.</span></h2>
     </div>
+    <div class="gap" aria-hidden="true"></div>
     <div class="bottom-block">
       <p class="body">BMW M's first engine, and the first BMW engine designed to race and to be sold in the same car.</p>
       <dl class="spec">
@@ -405,6 +407,7 @@ h2{
       <p class="eyebrow"><b>03</b><i></i>The rules</p>
       <h2>Four hundred road cars were the price of a grid slot<span class="dot">.</span></h2>
     </div>
+    <div class="gap" aria-hidden="true"></div>
     <div class="bottom-block">
       <p class="body">Group 4 asked for four hundred cars before it would let a maker race. BMW signed with Lamborghini to build them, the Italian money ran out, and BMW took the job back in April 1978 with seven prototypes finished.</p>
       <p class="cap">Seven prototypes, then four hundred and fifty three cars.</p>
@@ -416,6 +419,7 @@ h2{
       <p class="eyebrow"><b>04</b><i></i>The shape</p>
       <h2>A wedge drawn to cheat the air<span class="dot">.</span></h2>
     </div>
+    <div class="gap" aria-hidden="true"></div>
     <div class="bottom-block">
       <p class="body">Giorgetto Giugiaro drew the body at Italdesign. Underneath, Dallara's steel space frame carried the engine, the fuel and the driver.</p>
       <dl class="spec">
@@ -431,6 +435,7 @@ h2{
       <p class="eyebrow"><b>05</b><i></i>The series</p>
       <h2>Formula One drivers, identical cars, one trophy<span class="dot">.</span></h2>
     </div>
+    <div class="gap" aria-hidden="true"></div>
     <div class="bottom-block">
       <p class="body">Procar ran as a support race to Formula One in 1979 and 1980. Niki Lauda won the first year, Nelson Piquet the second. At Le Mans in 1979 the M1 Andy Warhol painted finished second in its class.</p>
       <p class="cap">Same cars for every driver. That was the point.</p>
@@ -442,6 +447,7 @@ h2{
       <p class="eyebrow"><b>06</b><i></i>The record</p>
       <h2>Rare the day it was made<span class="dot">.</span></h2>
     </div>
+    <div class="gap" aria-hidden="true"></div>
     <div class="bottom-block">
       <dl class="figures">
         <div><dt>Cars built</dt><dd>453</dd></div>
@@ -457,6 +463,7 @@ h2{
     <div class="top-block">
       <p class="eyebrow"><b>07</b><i></i>The car</p>
     </div>
+    <div class="gap" aria-hidden="true"></div>
     <div class="bottom-block">
       <h2>1978 to 1981.<br>Then it stopped<span class="dot">.</span></h2>
       <p class="lede">A rule change, a broken partnership and a Giugiaro wedge. BMW has not built a car quite like it since.</p>
